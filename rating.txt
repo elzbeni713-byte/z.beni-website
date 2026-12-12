@@ -5,17 +5,9 @@
 <div class="rating">★☆☆☆☆</div>
 ⯪
 
-<article class="book-card">
-            <img src="assets/deep end.jpg" alt="Book cover">
-
-            <h3>Deep end by Ali Hazelwood</h3>
-
-            <div class="rating">★★★⯪☆</div>
-
-            <p class="book-comment">
-              Marguerite and Shane were my favourite side characters throughout the series, so I was definitely set to enjoy a story involving the both of them!
-            </p>
-          </article>
+VAULT
+<article class="work-card"><div class="work-image image-slot"><img src="assets/work-2.jpg.jpg" alt="Writing project cover" onerror="this.style.display='none'"><div class="image-placeholder"><span>PROJECT COVER</span></div></div><div class="work-info"><p class="post-meta">SHORT STORIES · COLLECTION</p><h3>Passing Seasons</h3><p>Small love stories shaped by place, time, memory, and the lives we almost overlook.</p><a href="#" class="text-link">View project →</a></div></article>
+    <article class="work-card"><div class="work-image image-slot"><img src="assets/work-3.jpg.jpg" alt="Writing project cover" onerror="this.style.display='none'"><div class="image-placeholder"><span>PROJECT COVER</span></div></div><div class="work-info"><p class="post-meta">ESSAYS · PERSONAL</p><h3>Letters I Never Sent</h3><p>Personal pieces about growing up, creating, remembering, and putting feelings into words.</p><a href="#" class="text-link">View project →</a></div></article>
 
 <!-- Git Commands for next time -->
 <!-- 

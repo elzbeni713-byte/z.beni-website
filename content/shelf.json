@@ -1,0 +1,149 @@
+{
+ "items": [
+  {
+   "country": "MA",
+   "author": "Tahar Ben Jelloun",
+   "book": "The Sand Child"
+  },
+  {
+   "country": "MA",
+   "author": "Mohamed Choukri",
+   "book": "For Bread Alone"
+  },
+  {
+   "country": "MA",
+   "author": "Leila Abouzeid",
+   "book": "Year of the Elephant"
+  },
+  {
+   "country": "AL",
+   "author": "Ismail Kadare",
+   "book": "The General of the Dead Army"
+  },
+  {
+   "country": "AL",
+   "author": "Ismail Kadare",
+   "book": "Broken April"
+  },
+  {
+   "country": "AL",
+   "author": "Dritëro Agolli",
+   "book": "The Rise and Fall of Comrade Zylo"
+  },
+  {
+   "country": "JP",
+   "author": "Haruki Murakami",
+   "book": "Norwegian Wood"
+  },
+  {
+   "country": "JP",
+   "author": "Murasaki Shikibu",
+   "book": "The Tale of Genji"
+  },
+  {
+   "country": "JP",
+   "author": "Yasunari Kawabata",
+   "book": "Snow Country"
+  },
+  {
+   "country": "FR",
+   "author": "Victor Hugo",
+   "book": "Les Misérables"
+  },
+  {
+   "country": "FR",
+   "author": "Albert Camus",
+   "book": "The Stranger"
+  },
+  {
+   "country": "FR",
+   "author": "Simone de Beauvoir",
+   "book": "The Second Sex"
+  },
+  {
+   "country": "GB",
+   "author": "Jane Austen",
+   "book": "Pride and Prejudice"
+  },
+  {
+   "country": "GB",
+   "author": "Charles Dickens",
+   "book": "Great Expectations"
+  },
+  {
+   "country": "GB",
+   "author": "Virginia Woolf",
+   "book": "Mrs Dalloway"
+  },
+  {
+   "country": "US",
+   "author": "Toni Morrison",
+   "book": "Beloved"
+  },
+  {
+   "country": "US",
+   "author": "Mark Twain",
+   "book": "Adventures of Huckleberry Finn"
+  },
+  {
+   "country": "US",
+   "author": "Emily Dickinson",
+   "book": "The Complete Poems"
+  },
+  {
+   "country": "CO",
+   "author": "Gabriel García Márquez",
+   "book": "One Hundred Years of Solitude"
+  },
+  {
+   "country": "CO",
+   "author": "Laura Restrepo",
+   "book": "Delirium"
+  },
+  {
+   "country": "NG",
+   "author": "Chinua Achebe",
+   "book": "Things Fall Apart"
+  },
+  {
+   "country": "NG",
+   "author": "Chimamanda Ngozi Adichie",
+   "book": "Half of a Yellow Sun"
+  },
+  {
+   "country": "NG",
+   "author": "Wole Soyinka",
+   "book": "Death and the King's Horseman"
+  },
+  {
+   "country": "IN",
+   "author": "Rabindranath Tagore",
+   "book": "Gitanjali"
+  },
+  {
+   "country": "IN",
+   "author": "Arundhati Roy",
+   "book": "The God of Small Things"
+  },
+  {
+   "country": "IN",
+   "author": "R. K. Narayan",
+   "book": "Malgudi Days"
+  },
+  {
+   "country": "BR",
+   "author": "Jorge Amado",
+   "book": "Dona Flor and Her Two Husbands"
+  },
+  {
+   "country": "BR",
+   "author": "Clarice Lispector",
+   "book": "The Hour of the Star"
+  },
+  {
+   "country": "BR",
+   "author": "Machado de Assis",
+   "book": "The Posthumous Memoirs of Brás Cubas"
+  }
+ ]
+}

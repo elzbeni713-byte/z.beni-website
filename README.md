@@ -18,10 +18,10 @@ writer-vlog-site/
 ├── aboutme.html
 ├── blog.html
 ├── bookshelf.html
-├── gallery.html
-├── vault.html
+├── reading-map.html
+├── beni-diction.html
 ├── blog-post-template.html
-├── vault-post-template.html
+├── beni-diction-post-template.html
 ├── styles.css
 ├── script.js
 ├── netlify.toml
@@ -77,23 +77,23 @@ Then edit the title, image and text.
 
 To make the post appear on `blog.html`, add a link to it from the blog page.
 
-## Creating a vault post
+## Creating a Beni-diction post
 
 Copy:
 
 ```text
-vault-post-template.html
+beni-diction-post-template.html
 ```
 
 Rename it, for example:
 
 ```text
-my-first-vault-post.html
+my-first-beni-diction-post.html
 ```
 
 Then edit the title, image and text.
 
-To make the post appear on `vault.html`, add a link to it from the vault page.
+To make the post appear on `beni-diction.html`, add a link to it from the Beni-diction page.
 
 ## Deploying on Netlify
 
