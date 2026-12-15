@@ -144,6 +144,15 @@
    "country": "BR",
    "author": "Machado de Assis",
    "book": "The Posthumous Memoirs of Brás Cubas"
+  },
+  {
+   "country": "DE",
+   "book": "WW2",
+   "author": "Hitler",
+   "photo": "/assets/uploads/palette-mxozyjr3.png",
+   "cover": "/assets/uploads/story1-mxozypcb.png",
+   "about_author": "bombom",
+   "about_book": "bambim"
   }
  ]
 }
